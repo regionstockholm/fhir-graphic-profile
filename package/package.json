@@ -1,0 +1,13 @@
+{
+  "name" : "regionstockholm.fhir.template",
+  "type" : "fhir.template",
+  "license" : "CC0-1.0",
+  "description" : "Region Stockholm FHIR IG template: graphic profile on top of fhir2.base.template",
+  "author" : "Region Stockholm",
+  "canonical" : "https://github.com/regionstockholm/fhir-graphic-profile",
+  "base" : "fhir2.base.template",
+  "dependencies" : {
+    "fhir2.base.template" : "current"
+  },
+  "version" : "1.0.0"
+}
